@@ -24,11 +24,11 @@ public class Solution {
 
     public String withoutX(String s1) {
         y = (length(s1));
-        if(s1 substring(1)) = "x" && (s1 substring(y) = "x"); {
+        if(s1 substring(1).equals(x)) && (s1 substring(y).equals(x)); {
         return (s1 substring(1,y-1));
         
         else if 
-        (y.indexOf(s1) == "x");
+        (y.indexOf(s1).equals(x));
          return (s1 substring(0,y));
         else if 
         (s1.indexOf(1) = x);
@@ -41,13 +41,13 @@ public class Solution {
 
     public String fizzString(String s1) {
         x = length(s1);
-        if(s1 substring(1) == "f") && (s1 substring(x) == "b")
+        if(s1 substring(1).equals(f)) && (s1 substring(x).equals(b))
             return ("FizzBuzz");
         else if 
-        (s1 substring(1) == "f")
+        (s1 substring(1).equals(f))
             return "Fizz";
         else if 
-        (s1 substring(x) == "b")
+        (s1 substring(x).equals(b))
         return "Buzz";
         else 
         return s1;
