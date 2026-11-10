@@ -7,28 +7,63 @@ public class Solution {
     public Solution() {}
 
     public boolean endsLy(String x) {
-        //implement code here
+        if (x.contains(ly))
+        return true;
+        else
         return false;
     }
 
     public String conCat(String s1, String s2) {
-        //implement code here
-        return "";
+        x = (int)(length(s1));
+        y = (int)(length(s2));
+        if((int)indexOf(x)) = (s2.indexOf(1));
+        return s1.indexOf(0,x-1) + s2.indexOf(1,y);
+        else
+        return s1 + s2;
     }
 
     public String withoutX(String s1) {
-        //implement code here
-        return "";
+        y = (int)(length(s1));
+        if(s1.indexOf(1)) = "x" && (s1.indexOf(y) = "x");
+        return (s1.indexOf(1,y-1));
+        else if 
+        (y.indexOf(s1) == "x");
+        return (s1.indexOf(0,y));
+        else if 
+        (s1.indexOf(1)) = x;
+        return (s1.indexOf(1,y));
+        else 
+        return s1;
+        
+        
     }
 
     public String fizzString(String s1) {
-        //implement code here
-        return "";
+        x = (int)length(s1);
+        if(s1.indexOf(1) == "f") && (s1.indexOf(x) == "b")
+            return ("FizzBuzz");
+        else if 
+        (s1.indexOf(1) == "f")
+            return "Fizz";
+        else if 
+        (s1.indexOf(x) == "b")
+        return "Buzz";
+        else 
+        return s1;
+        
     }
 
     public String fizzString2(int x) {
-        //implement code here
-        return "";
+        if(x % 3) = 0 && (x % 5) = 0
+        return "FizzBuzz!";
+        else if 
+        (x % 3) = 0
+        return ("Fizz!");
+        else if 
+        (x % 5) = 0
+        return ("Buzz!");
+        else 
+        return "x!";
     }
 
 }
