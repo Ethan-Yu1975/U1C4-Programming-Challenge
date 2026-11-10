@@ -14,39 +14,40 @@ public class Solution {
     }
 
     public String conCat(String s1, String s2) {
-        x = (int)(length(s1));
-        y = (int)(length(s2));
-        if((int)indexOf(x)) = (s2.indexOf(1));
-        return s1.indexOf(0,x-1) + s2.indexOf(1,y);
+        x = (length(s1));
+        y = (length(s2));
+        if (s1 substring(x,x)) = (s2 substring(1,1));
+        return s1 substring(0,x-1) + s2 substring(1,y);
         else
         return s1 + s2;
     }
 
     public String withoutX(String s1) {
-        y = (int)(length(s1));
-        if(s1.indexOf(1)) = "x" && (s1.indexOf(y) = "x");
-        return (s1.indexOf(1,y-1));
+        y = (length(s1));
+        if(s1 substring(1)) = "x" && (s1 substring(y) = "x"); {
+        return (s1 substring(1,y-1));
+        
         else if 
         (y.indexOf(s1) == "x");
-        return (s1.indexOf(0,y));
+         return (s1 substring(0,y));
         else if 
-        (s1.indexOf(1)) = x;
-        return (s1.indexOf(1,y));
+        (s1.indexOf(1) = x);
+        return (s1 substring(1,y));
         else 
         return s1;
-        
+    }   
         
     }
 
     public String fizzString(String s1) {
-        x = (int)length(s1);
-        if(s1.indexOf(1) == "f") && (s1.indexOf(x) == "b")
+        x = length(s1);
+        if(s1 substring(1) == "f") && (s1 substring(x) == "b")
             return ("FizzBuzz");
         else if 
-        (s1.indexOf(1) == "f")
+        (s1 substring(1) == "f")
             return "Fizz";
         else if 
-        (s1.indexOf(x) == "b")
+        (s1 substring(x) == "b")
         return "Buzz";
         else 
         return s1;
