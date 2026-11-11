@@ -17,7 +17,7 @@ public class Solution {
         int x = s1.length();
         int y = s2.length();
         if (s1.substring(x-1).equals(s2.substring(0,1))) {
-        return s1.substring(0,x-1) + s2.substring(1,y);
+        return s1.substring(0,x) + s2.substring(1,y);
         }
         else
         {
@@ -53,11 +53,11 @@ public class Solution {
             return ("FizzBuzz");
         }
         else if 
-        (s1.substring(1).equals("f")) {
+        (s1.substring(0,1).equals("f")) {
             return "Fizz";
         }
         else if 
-        (s1.substring(x).equals("b")) {
+        (s1.substring(x-1).equals("b")) {
         return "Buzz";
         }
         else 
@@ -79,7 +79,7 @@ public class Solution {
         return ("Buzz!");
         }
         else {
-        return "x!";
+        return x + "!";
         }
     }
 
