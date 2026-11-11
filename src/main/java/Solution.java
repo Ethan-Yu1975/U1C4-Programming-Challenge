@@ -7,16 +7,16 @@ public class Solution {
     public Solution() {}
 
     public boolean endsLy(String x) {
-        if (x.contains(ly))
+        if (x.contains("ly"))
         return true;
         else
         return false;
     }
 
     public String conCat(String s1, String s2) {
-        x = (length(s1));
-        y = (length(s2));
-        if (s1.substring(x)).equals(s2.substring(1)); {
+        int x = s1.length();
+        int y = s2.length();
+        if (s1.substring(x-1).equals(s2.substring(0,1))) {
         return s1.substring(0,x-1) + s2.substring(1,y);
         }
         else
@@ -26,18 +26,18 @@ public class Solution {
     }
 
     public String withoutX(String s1) {
-        y = (length(s1));
-        if (s1.substring(1,1).equals("x")) && (s1.substring(y,y).equals("x")); {
+        int y = s1.length();
+        if (s1.substring(0,1).equals("x") && s1.substring(y-1).equals("x")) {
         return (s1.substring(1,y-1));
         }
         else if 
-        (y.indexOf(s1).equals("x")); {
-         return (s1.substring(0,y));
+        (s1.substring(0,1).equals("x")) {
+         return (s1.substring(1,y));
         }
         else if 
-        (s1.indexOf(1) = "x");
+        (s1.substring(y-1).equals("x"))
         {
-        return (s1.substring(1,y));
+        return (s1.substring(0,y-1));
         }
         else 
         {
@@ -45,11 +45,11 @@ public class Solution {
         }
     }   
         
-    }
+    
 
     public String fizzString(String s1) {
-        x = length(s1);
-        if(s1.substring(1).equals("f")) && (s1.substring(x).equals("b")) {
+        int x = s1.length();
+        if(s1.substring(0,1).equals("f") && s1.substring(x-1).equals("b")) {
             return ("FizzBuzz");
         }
         else if 
@@ -67,15 +67,15 @@ public class Solution {
     }
 
     public String fizzString2(int x) {
-        if(x % 3) == 0 && (x % 5) == 0 {
+        if(x % 3 == 0 && x % 5 == 0) {
         return "FizzBuzz!";
         }
         else if 
-        (x % 3) == 0 {
+        (x % 3 == 0) {
         return ("Fizz!");
         }
         else if 
-        (x % 5) == 0 {
+        (x % 5 == 0) {
         return ("Buzz!");
         }
         else {
