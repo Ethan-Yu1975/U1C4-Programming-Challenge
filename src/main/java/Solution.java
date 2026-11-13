@@ -16,10 +16,14 @@ public class Solution {
     public String conCat(String s1, String s2) {
         int x = s1.length();
         int y = s2.length();
+        if(s1.equals("")||s2.equals("")) {
+        return  s1 + s2;
+         
+        }
         if (s1.substring(x-1).equals(s2.substring(0,1))) {
         return s1.substring(0,x) + s2.substring(1,y);
         }
-        else
+        else 
         {
         return s1 + s2;
         }
